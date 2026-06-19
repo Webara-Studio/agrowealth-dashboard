@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-50: #eef0ff;
+  --color-royal-100: #dde1ff;
+  --color-royal-200: #c2c8ff;
+  --color-royal-300: #979fff;
+  --color-royal-400: #6b6dff;
+  --color-royal-500: #4a4cff;
+  --color-royal-600: #323395;
+  --color-royal-700: #2a2a78;
+  --color-royal-800: #1e1e5a;
+  --color-royal-900: #181c44;
+  --color-royal-950: #0f1028;
+
+  --color-gold-400: #d4af37;
+  --color-gold-500: #c9a227;
+  --color-gold-600: #a68520;
+}
+
+body {
+  background-color: var(--color-royal-950);
+  color: white;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  background-color: rgba(24, 28, 68, 0.6);
+  border: 1px solid rgba(42, 42, 120, 0.3);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  backdrop-filter: blur(8px);
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--color-royal-200);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.btn-primary {
+  background-color: var(--color-royal-600);
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+}
+.btn-primary:hover {
+  background-color: var(--color-royal-500);
+}
+
+.btn-gold {
+  background-color: var(--color-gold-500);
+  color: var(--color-royal-950);
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+}
+.btn-gold:hover {
+  background-color: var(--color-gold-400);
+}
